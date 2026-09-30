@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "Topic 1: Async Web Routing",
+    "repo": "fastapi/fastapi",
+    "query": "async def get_route_handler RequestValidationError status_code",
+    "latencyMs": 0.553,
+    "topMatch": "APIRouter.get_route_handler",
+    "passed": true,
+    "packedCount": 3,
+    "packedChars": 1360
+  },
+  {
+    "topic": "Topic 2: Protocol Tree / UI Formatting",
+    "repo": "Textualize/rich",
+    "query": "def print Console render_objects Segment style buffer",
+    "latencyMs": 0.108,
+    "topMatch": "Console.print",
+    "passed": true,
+    "packedCount": 3,
+    "packedChars": 1271
+  },
+  {
+    "topic": "Topic 3: Connection Pools / HTTP Adapters",
+    "repo": "psf/requests",
+    "query": "def send HTTPAdapter urllib3 connection pool MaxRetryError",
+    "latencyMs": 0.095,
+    "topMatch": "HTTPAdapter.send",
+    "passed": true,
+    "packedCount": 3,
+    "packedChars": 1695
+  }
+]

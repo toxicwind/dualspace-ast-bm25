@@ -1,0 +1,67 @@
+{
+  "timestamp": 1790625154.7270555,
+  "ast_graph": {
+    "total_nodes": 7,
+    "nodes": [
+      {
+        "file": "routing.py",
+        "type": "class",
+        "name": "APIRouter",
+        "line": 2
+      },
+      {
+        "file": "routing.py",
+        "type": "fn",
+        "name": "__init__",
+        "line": 3
+      },
+      {
+        "file": "routing.py",
+        "type": "async_fn",
+        "name": "get_route_handler",
+        "line": 5
+      },
+      {
+        "file": "routing.py",
+        "type": "fn",
+        "name": "resolve",
+        "line": 8
+      },
+      {
+        "file": "adapters.py",
+        "type": "class",
+        "name": "HTTPAdapter",
+        "line": 2
+      },
+      {
+        "file": "adapters.py",
+        "type": "fn",
+        "name": "__init__",
+        "line": 3
+      },
+      {
+        "file": "adapters.py",
+        "type": "fn",
+        "name": "send",
+        "line": 5
+      }
+    ]
+  },
+  "bm25_lexical": {
+    "unique_terms": 29,
+    "avg_doc_length": 24.5,
+    "sample_terms": [
+      "class",
+      "apirouter",
+      "def",
+      "__init__",
+      "self,",
+      "prefix=\"\"",
+      "self",
+      "prefix",
+      "async",
+      "get_route_handler"
+    ]
+  },
+  "structural_difference": "AST captures semantic hierarchy (class->method containment, async decorators, call edges) but ignores comments and docstrings. BM25 captures unindexed text tokens and error messages but lacks topological adjacency and drops syntactic call scope."
+}

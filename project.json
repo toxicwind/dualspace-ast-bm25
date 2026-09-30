@@ -1,0 +1,23 @@
+{
+  "name": "@sovereign/dual-space-code-retriever",
+  "version": "1.0.0",
+  "description": "Ultra-Fast Dual-Space AST Call-Graph + BM25 Reciprocal Rank Fusion Code Retrieval Engine for Autonomous Coding Agents",
+  "type": "module",
+  "main": "src/dual_space_engine.js",
+  "scripts": {
+    "test": "node --test tests/indexer.test.js",
+    "test:coverage": "node --experimental-test-coverage --test tests/indexer.test.js",
+    "benchmark": "node scripts/run_benchmarks.js"
+  },
+  "keywords": [
+    "ast",
+    "bm25",
+    "rrf",
+    "code-search",
+    "agent-retrieval",
+    "swe-bench",
+    "bun"
+  ],
+  "author": "Toxic Wind / Sovereign Skunk Works",
+  "license": "Apache-2.0"
+}
